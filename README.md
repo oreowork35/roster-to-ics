@@ -2,6 +2,9 @@
 
 貼上班表文字，預覽後下載 `.ics` 日曆檔，匯入 Google 日曆 / Apple 日曆就得。
 
+- 線上直接用（GitHub Pages，唔使下載）：https://oreowork35.github.io/roster-to-ics/
+- 原始碼：https://github.com/oreowork35/roster-to-ics
+
 ## 用法
 
 1. 用瀏覽器開 `index.html`（直接開檔案就得，唔使裝嘢、唔使上網）
